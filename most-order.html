@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order - MR.COFFEE</title>
+  <link rel="icon" type="image/x-icon" href="/Gambar/MR.COFFEE-Logo-BG.png">
+  <link rel="stylesheet" href="most-order.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="index.html" class="brand-name">MR.COFFEE</a>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="reward.html">Reward</a>
+      <a href="about-us.html">About Us</a>
+      <a href="menu.html">Menu</a>
+      <a href="most-order.html">Order</a>
+    </nav>
+  </header>
+
+    <!-- Order Form -->
+  <div class="container animate-fade-slide animate-delay-1">
+    <h1>Place Your Order</h1>
+
+    <div class="section animate-fade-slide animate-delay-2">
+      <h3>Personal Information</h3>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your full name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Your email address">
+
+      <label for="address">Delivery Address</label>
+      <textarea id="address" placeholder="Your delivery address"></textarea>
+    </div>
+
+    <div class="section animate-fade-slide animate-delay-3">
+      <h3>Order Details</h3>
+      <label for="product">Select Product</label>
+      <select id="product">
+        <option value="0.00">Choose a product...</option>
+        <option value="9.50">Americano ($9.50)</option>
+        <option value="11.90">Cold Brew ($11.90)</option>
+        <option value="10.00">Cappucino ($10.00)</option>
+        <option value="12.30">Vanilla Frappe ($12.30)</option>
+        <option value="12.00">Sandwich Toast ($12.00)</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" value="1" min="1" max="10">
+
+      <div class="addons">
+        <label><input type="checkbox" value="1.25"> Extra Espresso Shot (+ $1.25)</label>
+        <label><input type="checkbox" value="0.75"> Whipped Cream (+ $0.75)</label>
+        <label><input type="checkbox" value="0.50"> Caramel Syrup (+ $0.50)</label>
+        <label><input type="checkbox" value="0.50"> Vanilla Syrup (+ $0.50)</label>
+        <label><input type="checkbox" value="0.50"> Hazelnut Syrup (+ $0.50)</label>
+      </div>
+
+      <div class="total" id="total">Total: $0.00</div>
+    </div>
+
+    <div class="order-button-container animate-fade-slide animate-delay-4">
+    <button type="button" class="order-button">Order</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-map-marker-alt"></i> Jln. Raya No 1</p>
+      <p><i class="fas fa-phone"></i> (021) 4567890</p>
+      <p><i class="fas fa-envelope"></i> info@mrcoffee.com</p>
+    </div>
+
+    <div class="footer-center">
+      <img src="/Gambar/MR.COFFEE-Logo-Design.png" alt="MR.COFFEE" class="footer-logo" />
+      <div class="footer-links">
+        <a href="#">Privacy Statement</a>
+        <span>|</span>
+        <a href="#">Terms of Use</a>
+        <span>|</span>
+        <a href="#">Site Map</a>
+        <span>|</span>
+        <a href="#">Cookie Preferences</a>
+      </div>
+      <p class="copyright">© 2025 MR.COFFEE. All rights reserved.</p>
+    </div>
+
+    <div class="footer-right">
+      <p><i class="fab fa-instagram"></i> @mrcoffee.id</p>
+      <p><i class="fab fa-facebook"></i> @mrcoffee.id</p>
+      <p><i class="fab fa-twitter"></i> @mrcoffee.id</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
